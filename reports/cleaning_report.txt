@@ -1,0 +1,147 @@
+RETAIL SALES CLEANING PIPELINE REPORT
+=====================================
+
+Number of input files:
+2
+
+Input files:
+messy_retail_test.xlsx
+messy_retail_test_2.xlsx
+
+Total original rows:
+502
+
+Final retained rows:
+487
+
+Rejected rows:
+15
+
+Total anomaly records:
+157
+
+
+ANOMALY SUMMARY
+---------------
+
+Reason
+Missing CustomerID                         112
+Negative Quantity (Return/Cancellation)     21
+Missing Description                          9
+Missing StockCode                            8
+Negative UnitPrice                           5
+Exact duplicate record                       2
+
+
+DATA TYPE VALIDATION
+--------------------
+
+Quantity:
+int64
+
+UnitPrice:
+float64
+
+InvoiceDate:
+datetime64[us]
+
+
+REMAINING FLAGGED VALUES
+------------------------
+
+Missing Description:
+9
+
+Missing CustomerID:
+112
+
+Invalid InvoiceDate:
+0
+
+Negative quantities retained:
+21
+
+
+VALIDATION
+----------
+
+Row reconciliation:
+PASSED
+
+Required columns:
+PASSED
+
+Numeric data types:
+PASSED
+
+Date data type:
+PASSED
+
+Negative UnitPrice check:
+PASSED
+
+Negative quantities retained:
+21
+
+Pipeline validation:
+PASSED
+
+
+OUTPUT FILES
+------------
+
+Cleaned data:
+C:\Users\Lenovo\Desktop\python_projects\Retail_Sales_Cleaning_Pipeline\outputs\clean_sales.csv
+
+Anomaly log:
+C:\Users\Lenovo\Desktop\python_projects\Retail_Sales_Cleaning_Pipeline\outputs\anomaly_log.csv
+
+Cleaning report:
+C:\Users\Lenovo\Desktop\python_projects\Retail_Sales_Cleaning_Pipeline\reports\cleaning_report.txt
+
+
+CLEANING POLICY
+---------------
+
+Negative UnitPrice:
+Rejected because negative sales prices are considered invalid
+for this cleaning pipeline.
+
+Exact duplicate records:
+Rejected.
+
+Missing StockCode:
+Rejected because StockCode is required for reliable
+product-level analysis.
+
+Missing Description:
+Flagged but retained.
+
+Missing CustomerID:
+Flagged but retained because the transaction can still
+be useful for sales analysis.
+
+Negative Quantity:
+Flagged but retained because negative quantities can represent
+legitimate returns or cancellations.
+
+Invalid dates:
+Flagged.
+
+Country values:
+Whitespace and known capitalization variations were standardized.
+
+The raw input files were not modified.
+
+
+REPRODUCIBILITY
+---------------
+
+The pipeline processes all Excel files located in:
+
+C:\Users\Lenovo\Desktop\python_projects\Retail_Sales_Cleaning_Pipeline\data\corrupted
+
+The same pipeline can be rerun on the same input files
+without modifying the raw source data.
+
+The pipeline completed successfully.

@@ -1,0 +1,158 @@
+InputFile,RecordID,Reason,Action
+messy_retail_test.xlsx,577531,Negative UnitPrice,Rejected
+messy_retail_test.xlsx,559133,Negative UnitPrice,Rejected
+messy_retail_test.xlsx,566922,Negative UnitPrice,Rejected
+messy_retail_test.xlsx,562377,Exact duplicate record,Rejected
+messy_retail_test.xlsx,555200,Missing StockCode,Rejected
+messy_retail_test.xlsx,554974,Missing StockCode,Rejected
+messy_retail_test.xlsx,550972,Missing StockCode,Rejected
+messy_retail_test.xlsx,576652,Missing StockCode,Rejected
+messy_retail_test.xlsx,546157,Missing StockCode,Rejected
+messy_retail_test.xlsx,545721,Missing Description,Flagged
+messy_retail_test.xlsx,573399,Missing Description,Flagged
+messy_retail_test.xlsx,551954,Missing Description,Flagged
+messy_retail_test.xlsx,563745,Missing Description,Flagged
+messy_retail_test.xlsx,540418,Missing Description,Flagged
+messy_retail_test.xlsx,574257,Missing Description,Flagged
+messy_retail_test.xlsx,576200,Missing CustomerID,Flagged
+messy_retail_test.xlsx,577076,Missing CustomerID,Flagged
+messy_retail_test.xlsx,568909,Missing CustomerID,Flagged
+messy_retail_test.xlsx,578072,Missing CustomerID,Flagged
+messy_retail_test.xlsx,560491,Missing CustomerID,Flagged
+messy_retail_test.xlsx,540418,Missing CustomerID,Flagged
+messy_retail_test.xlsx,545715,Missing CustomerID,Flagged
+messy_retail_test.xlsx,565841,Missing CustomerID,Flagged
+messy_retail_test.xlsx,574074,Missing CustomerID,Flagged
+messy_retail_test.xlsx,540468,Missing CustomerID,Flagged
+messy_retail_test.xlsx,561369,Missing CustomerID,Flagged
+messy_retail_test.xlsx,540681,Missing CustomerID,Flagged
+messy_retail_test.xlsx,562717,Missing CustomerID,Flagged
+messy_retail_test.xlsx,554959,Missing CustomerID,Flagged
+messy_retail_test.xlsx,578844,Missing CustomerID,Flagged
+messy_retail_test.xlsx,579777,Missing CustomerID,Flagged
+messy_retail_test.xlsx,555924,Missing CustomerID,Flagged
+messy_retail_test.xlsx,574257,Missing CustomerID,Flagged
+messy_retail_test.xlsx,580610,Missing CustomerID,Flagged
+messy_retail_test.xlsx,550496,Missing CustomerID,Flagged
+messy_retail_test.xlsx,559051,Missing CustomerID,Flagged
+messy_retail_test.xlsx,565232,Missing CustomerID,Flagged
+messy_retail_test.xlsx,540154,Missing CustomerID,Flagged
+messy_retail_test.xlsx,576837,Missing CustomerID,Flagged
+messy_retail_test.xlsx,543172,Missing CustomerID,Flagged
+messy_retail_test.xlsx,568721,Missing CustomerID,Flagged
+messy_retail_test.xlsx,544684,Missing CustomerID,Flagged
+messy_retail_test.xlsx,550636,Missing CustomerID,Flagged
+messy_retail_test.xlsx,561214,Missing CustomerID,Flagged
+messy_retail_test.xlsx,540468,Missing CustomerID,Flagged
+messy_retail_test.xlsx,560567,Missing CustomerID,Flagged
+messy_retail_test.xlsx,540646,Missing CustomerID,Flagged
+messy_retail_test.xlsx,578344,Missing CustomerID,Flagged
+messy_retail_test.xlsx,546008,Missing CustomerID,Flagged
+messy_retail_test.xlsx,579777,Missing CustomerID,Flagged
+messy_retail_test.xlsx,559923,Missing CustomerID,Flagged
+messy_retail_test.xlsx,554956,Missing CustomerID,Flagged
+messy_retail_test.xlsx,542255,Missing CustomerID,Flagged
+messy_retail_test.xlsx,576673,Missing CustomerID,Flagged
+messy_retail_test.xlsx,575138,Missing CustomerID,Flagged
+messy_retail_test.xlsx,541827,Missing CustomerID,Flagged
+messy_retail_test.xlsx,569202,Missing CustomerID,Flagged
+messy_retail_test.xlsx,548167,Missing CustomerID,Flagged
+messy_retail_test.xlsx,548163,Missing CustomerID,Flagged
+messy_retail_test.xlsx,579289,Missing CustomerID,Flagged
+messy_retail_test.xlsx,546388,Missing CustomerID,Flagged
+messy_retail_test.xlsx,550542,Missing CustomerID,Flagged
+messy_retail_test.xlsx,542541,Missing CustomerID,Flagged
+messy_retail_test.xlsx,541129,Missing CustomerID,Flagged
+messy_retail_test.xlsx,567901,Missing CustomerID,Flagged
+messy_retail_test.xlsx,537645,Missing CustomerID,Flagged
+messy_retail_test.xlsx,538566,Missing CustomerID,Flagged
+messy_retail_test.xlsx,576837,Missing CustomerID,Flagged
+messy_retail_test.xlsx,578827,Missing CustomerID,Flagged
+messy_retail_test.xlsx,572185,Missing CustomerID,Flagged
+messy_retail_test.xlsx,561515,Missing CustomerID,Flagged
+messy_retail_test.xlsx,564755,Missing CustomerID,Flagged
+messy_retail_test.xlsx,541219,Missing CustomerID,Flagged
+messy_retail_test.xlsx,577078,Missing CustomerID,Flagged
+messy_retail_test.xlsx,552662,Missing CustomerID,Flagged
+messy_retail_test.xlsx,577358,Missing CustomerID,Flagged
+messy_retail_test.xlsx,542115,Missing CustomerID,Flagged
+messy_retail_test.xlsx,541830,Missing CustomerID,Flagged
+messy_retail_test.xlsx,566164,Missing CustomerID,Flagged
+messy_retail_test.xlsx,543909,Missing CustomerID,Flagged
+messy_retail_test.xlsx,539958,Missing CustomerID,Flagged
+messy_retail_test.xlsx,548522,Missing CustomerID,Flagged
+messy_retail_test.xlsx,577768,Missing CustomerID,Flagged
+messy_retail_test.xlsx,558904,Missing CustomerID,Flagged
+messy_retail_test.xlsx,538071,Missing CustomerID,Flagged
+messy_retail_test.xlsx,546306,Missing CustomerID,Flagged
+messy_retail_test.xlsx,557324,Missing CustomerID,Flagged
+messy_retail_test.xlsx,C572489,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,536532,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,572681,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,548309,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C546730,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C559030,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,574257,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C578144,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C550355,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C543611,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C541863,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test.xlsx,C545997,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,567295,Negative UnitPrice,Rejected
+messy_retail_test_2.xlsx,569241,Negative UnitPrice,Rejected
+messy_retail_test_2.xlsx,576646,Exact duplicate record,Rejected
+messy_retail_test_2.xlsx,572219,Missing StockCode,Rejected
+messy_retail_test_2.xlsx,571672,Missing StockCode,Rejected
+messy_retail_test_2.xlsx,556237,Missing StockCode,Rejected
+messy_retail_test_2.xlsx,541880,Missing Description,Flagged
+messy_retail_test_2.xlsx,580527,Missing Description,Flagged
+messy_retail_test_2.xlsx,568798,Missing Description,Flagged
+messy_retail_test_2.xlsx,564632,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,569564,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,550521,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,541422,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,563734,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,575947,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,558904,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,556813,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,580729,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,569700,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,576646,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,579777,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,544767,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,541104,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,557502,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,536876,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,565233,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,576837,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,552662,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,547042,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,561820,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,550500,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,558120,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,541827,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,556812,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,559521,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,557502,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,558475,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,558904,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,537237,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,550953,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,541131,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,547964,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,541592,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,569372,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,540848,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,576644,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,559338,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,541830,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,567901,Missing CustomerID,Flagged
+messy_retail_test_2.xlsx,580164,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,580729,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,569700,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,C561059,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,C540837,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,C552343,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,C569985,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,C566751,Negative Quantity (Return/Cancellation),Flagged
+messy_retail_test_2.xlsx,C576248,Negative Quantity (Return/Cancellation),Flagged
